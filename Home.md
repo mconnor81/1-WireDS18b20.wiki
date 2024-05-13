@@ -1,0 +1,2 @@
+Welcome to the 1-WireDS18b20 wiki!
+I created this software to allow me to reuse the existing phone lines in my house for getting temperatures from each room without adding extra wiring or lots of separate devices using either my wifi or zigbee network
